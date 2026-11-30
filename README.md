@@ -1,5 +1,7 @@
 # Maze Solver — AI Search Visualizer
 
+🌐 **Live demo:** [https://nqvid84.github.io/maze-solver/](https://nqvid84.github.io/maze-solver/)
+
 An interactive university Artificial Intelligence project for designing grid-based mazes and visualizing how **Breadth-First Search (BFS)**, **Depth-First Search (DFS)**, and **A\*** explore state spaces and find paths from **Start** to **Goal**.
 
 ---
